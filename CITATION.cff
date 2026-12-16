@@ -4,23 +4,19 @@ title: "Southeast Asian Masting Phenology: Data and Analysis Code"
 authors:
   - family-names: "Lieb"
     given-names: "Zoë Evans"
-    # orcid: "https://orcid.org/0000-0003-3976-3390"
+    orcid: "https://orcid.org/0000-0003-3976-3390"
 repository-code: "https://github.com/ZoeLieb1/sea-masting-phenology"
 license: MIT
-version: 0.1.0
-date-released: "2026-07-27"
+version: 2.0.0
+date-released: "2026-12-15"
 preferred-citation:
   type: article
-  title: "[Paper title]"                      # TODO: update once finalised
+  title: "Five decades of observations reveal regional features of synchronized masting across Southeast Asia"
   authors:
     - family-names: "Lieb"
-      given-names: "Zoë"
-    # add co-authors here in order
-  journal: "Ecology Letters"
-  year: 2026                                   # TODO: update to publication year
-  status: "in-review"                          # TODO: change to published status
-  # volume: ""                                 # TODO: add on publication
-  # issue: ""                                  # TODO: add on publication
-  # start: ""                                  # TODO: add page range on publication
-  # end: ""
-  # doi: ""                                    # TODO: add paper DOI on publication
+      given-names: "Zoë Evans"
+    # add co-authors here in order at acceptance
+  journal: "Current Biology"
+  year: 2027
+  status: "submitted"
+  # volume, issue, start, end, doi: add on publication
