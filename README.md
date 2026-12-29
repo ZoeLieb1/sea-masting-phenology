@@ -1,4 +1,6 @@
-# Southeast Asian Masting Phenology
+# MASTSEA: Masting in Southeast Asia
+
+MASTSEA is a harmonised dataset of general flowering and mast fruiting records from 31 sites across Brunei, Indonesia, Malaysia and Singapore (1972–2026), with the code used to analyse it.
 
 Data and analysis code accompanying:
 
